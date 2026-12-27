@@ -25,7 +25,7 @@ scrape_configs:
           __param_module: http_labts
 
       - targets:
-          - https://scientia.doc.ic.ac.uk/
+          - https://scientia.doc.ic.ac.uk/api/status
         labels:
           service: scientia
           __param_module: http_scientia

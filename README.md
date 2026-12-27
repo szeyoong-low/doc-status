@@ -14,7 +14,7 @@ A grassroots initiative to help Imperial Computing achieve enterprise-grade site
 
 - Service degradation frequently happen without warning, regardless of whether they are due to unforeseen technical failures or planned downtime.
 
-- The [Computing Support Group (CSG)](https://www.imperial.ac.uk/computing/people/csg/) running the underlying infrastructure is severely understaffed and under-resourced. They do not have sufficient manpower to administer the department's systems and complete crucial upgrades, let alone provide support outside of working hours when most incidents happen (especially around 7pm deadlines).
+- The [Computing Support Group (CSG)](https://www.imperial.ac.uk/computing/people/csg/) running the underlying infrastructure is understaffed and under-resourced. They do not have sufficient manpower to administer the department's systems and complete crucial upgrades, let alone provide support outside of working hours when most incidents happen (especially around 7pm deadlines).
 
 - Students have become apathetic about the reliability of deparment services. Sentiment towards CSG and developers is negative.
 

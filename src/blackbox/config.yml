@@ -22,4 +22,4 @@ modules:
     http:
       <<: *http_defaults
       fail_if_body_not_matches_regexp:
-        - "<title>Scientia</title>"
+        - "{\"status\":\"alive\",\"version\":\"1.0\",\"environment\":\"production\",\"testing\":false}"

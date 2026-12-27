@@ -429,7 +429,7 @@
                   "showLineNumbers": false,
                   "showMiniMap": false
                 },
-                "content": "- The colour scheme is just for illustration and does not correspond to an SLO.\n- 24/7 monitoring began on 25 December 2026. DoC services are probed from an Azure Virtual Machine in the Denmark East region.",
+                "content": "- The colour scheme is just for illustration and does not correspond to an SLO.\n- 24/7 monitoring began on 25 December 2026. DoC services are probed from an Azure Virtual Machine in the Denmark East region.\n- Probe endpoints:\n  - LabTS:\n    - https://teaching.doc.ic.ac.uk/labts/users/sign_in\n  - GitLab:\n    - https://gitlab.doc.ic.ac.uk/users/sign_in\n  - Scientia:\n    - https://scientia.doc.ic.ac.uk/api/status (since ~16:10 GMT+0 27 Dec 2026)\n    - https://scientia.doc.ic.ac.uk/ (since start of monitoring)",
                 "mode": "markdown"
               }
             },
