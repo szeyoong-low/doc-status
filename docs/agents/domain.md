@@ -4,7 +4,7 @@ How the engineering skills should consume this repo's domain documentation when 
 
 ## Where domain docs live
 
-Domain documentation for project-99 (the glossary, project context, ADRs and architecture overviews) lives in the GitHub wiki, which is cloned as the `doc-status.wiki/` submodule. It is committed separately from the code and published as wiki pages. Agent steering (`CLAUDE.md`, `docs/agents/`) stays in this repo, not the wiki. This **overrides** the default locations the skills assume:
+Domain documentation for doc-status (the glossary, project context, ADRs and architecture overviews) lives in the GitHub wiki, which is cloned as the `doc-status.wiki/` submodule. It is committed separately from the code and published as wiki pages. Agent steering (`CLAUDE.md`, `docs/agents/`) stays in this repo, not the wiki. This **overrides** the default locations the skills assume:
 
 | Skills' default        | In this repo                                  |
 | ---------------------- | --------------------------------------------- |
@@ -26,7 +26,7 @@ If any of these files don't exist, **proceed silently**. Don't flag their absenc
 Single-context repo:
 
 ```
-project-99/
+doc-status/
 ├── CLAUDE.md
 ├── docs/agents/                  ← agent steering (stays in the repo)
 ├── doc-status.wiki/              ← git submodule (the GitHub wiki)

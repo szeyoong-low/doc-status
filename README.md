@@ -1,4 +1,4 @@
-# Project 99
+# DoC Status
 
 A grassroots initiative to help Imperial Computing achieve enterprise-grade site reliability.
 
@@ -74,8 +74,8 @@ My objective is to build a minimum viable product of phase 1 that I can hand ove
 
 Phase 2 will most likely be done as part of the [Designing for Real People](https://www.imperial.ac.uk/computing/current-students/course-admin/noticeboards/second-year/projects/) group project in the summer term.
 
-Phase 3 will require broader awareness of the importance of Project 99, which is best provided by a strong demonstration of value from phases 1 and 2.
+Phase 3 will require broader awareness of the importance of DoC Status, which is best provided by a strong demonstration of value from phases 1 and 2.
 
-## Behind the name
+## Note on the project name
 
-[99% availability](https://sre.google/sre-book/availability-table/) is considered by the site reliability community as [below the baseline expectations](https://monitoristic.com/blog/uptime-sla-explained) for any system depended upon by real-world users. Nonetheless, my objective is to get Imperial Computing from having no SLO to fighting for an acceptable one. Rigour is the first step in the transition from a "system administration" approach to a "site reliability engineering" approach.
+This project was previously codenamed "Project 99". All references with a functional impact have been renamed.

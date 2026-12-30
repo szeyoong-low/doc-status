@@ -1,4 +1,4 @@
-# project-99
+# doc-status
 
 ## Ground rules
 
@@ -19,7 +19,7 @@
 
 ### Issue tracker
 
-Issues are tracked in GitHub Issues for `szeyoong-low/project-99` using the `gh` CLI. See `docs/agents/issue-tracker.md`.
+Issues are tracked in GitHub Issues for `szeyoong-low/doc-status` using the `gh` CLI. See `docs/agents/issue-tracker.md`.
 
 ### Triage labels
 
