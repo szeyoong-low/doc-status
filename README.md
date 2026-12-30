@@ -36,7 +36,7 @@ The following are a subset of the problems I observed, on which I have acheived 
 
 ### Phase 1: Monitoring and observability
 
-Read about the design and implementation details [here](https://github.com/szeyoong-low/project-99/wiki).
+Read about the design and implementation details [here](https://github.com/szeyoong-low/doc-status/wiki).
 
 - Publish site reliability metrics such as the uptime of key services.
 
