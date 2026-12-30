@@ -1,3 +1,3 @@
-[submodule "project-99.wiki"]
-	path = project-99.wiki
-	url = https://github.com/szeyoong-low/project-99.wiki.git
+[submodule "doc-status.wiki"]
+	path = doc-status.wiki
+	url = https://github.com/szeyoong-low/doc-status.wiki.git
