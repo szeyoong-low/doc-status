@@ -429,7 +429,44 @@
                   "showLineNumbers": false,
                   "showMiniMap": false
                 },
-                "content": "- The colour scheme is just for illustration and does not correspond to an SLO.\n- 24/7 monitoring began on 25 December 2026. DoC services are probed from an Azure Virtual Machine in the Denmark East region.\n- Probe endpoints:\n  - LabTS:\n    - https://teaching.doc.ic.ac.uk/labts/users/sign_in\n  - GitLab:\n    - https://gitlab.doc.ic.ac.uk/users/sign_in\n  - Scientia:\n    - https://scientia.doc.ic.ac.uk/api/status (since ~16:10 GMT+0 27 Dec 2026)\n    - https://scientia.doc.ic.ac.uk/ (since start of monitoring)",
+                "content": "- The colour scheme is just for illustration and does not correspond to an SLO.\n- DoC services are probed via HTTPS from an Azure Virtual Machine in the Denmark East region.\n- 24/7 monitoring began on 25 December 2026. However, monitoring may be paused briefly during deployments and maintenance on the monitoring VM.\n- Probe endpoints:\n  - LabTS:\n    - https://teaching.doc.ic.ac.uk/labts/users/sign_in\n  - GitLab:\n    - https://gitlab.doc.ic.ac.uk/users/sign_in\n  - Scientia:\n    - https://scientia.doc.ic.ac.uk/api/status (since ~16:10 GMT+0 27 Dec 2026)\n    - https://scientia.doc.ic.ac.uk/ (since start of monitoring)",
+                "mode": "markdown"
+              }
+            },
+            "version": "13.3.3"
+          }
+        }
+      },
+      "panel-6": {
+        "kind": "Panel",
+        "spec": {
+          "data": {
+            "kind": "QueryGroup",
+            "spec": {
+              "queries": [],
+              "queryOptions": {},
+              "transformations": []
+            }
+          },
+          "description": "",
+          "id": 6,
+          "links": [],
+          "title": "About this project",
+          "vizConfig": {
+            "group": "text",
+            "kind": "VizConfig",
+            "spec": {
+              "fieldConfig": {
+                "defaults": {},
+                "overrides": []
+              },
+              "options": {
+                "code": {
+                  "language": "plaintext",
+                  "showLineNumbers": false,
+                  "showMiniMap": false
+                },
+                "content": "DoC Status is a grassroots initiative to help Imperial Computing achieve enterprise-grade site reliability.\n\nView the repo at <https://github.com/szeyoong-low/doc-status>.",
                 "mode": "markdown"
               }
             },
@@ -491,6 +528,19 @@
               "height": 10,
               "width": 12,
               "x": 0,
+              "y": 20
+            }
+          },
+          {
+            "kind": "GridLayoutItem",
+            "spec": {
+              "element": {
+                "kind": "ElementReference",
+                "name": "panel-6"
+              },
+              "height": 10,
+              "width": 12,
+              "x": 12,
               "y": 20
             }
           }

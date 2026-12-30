@@ -62,7 +62,7 @@ Note that Grafana has OpenAPI specs at the `/swagger` endpoint.
 
 ### Recording rules
 
-Recording rules live in `src/prometheus/rules/`, which Compose mounts at `/etc/prometheus/rules/`. Their `promtool test rules` unit tests live in `test/prometheus/`, and `./scripts/check-config.sh` runs them. Per-Day rules follow [ADR-0005](https://github.com/szeyoong-low/project-99/wiki/ADR-0005-Daily-series-per-London-day):
+Recording rules live in `src/prometheus/rules/`, which Compose mounts at `/etc/prometheus/rules/`. Their `promtool test rules` unit tests live in `test/prometheus/`, and `./scripts/check-config.sh` runs them. Per-Day rules follow [ADR-0005](https://github.com/szeyoong-low/doc-status/wiki/ADR-0005-Daily-series-per-London-day):
 
 - `london-time.yml` holds the London Day start. Every per-Day rule reads it.
 - `london-day.yml` holds the per-Day rules. They must not use the `@` modifier, and the config check fails if they do.
@@ -115,8 +115,8 @@ az account set --subscription "$AZURE_SUBSCRIPTION_ID"
 **A shell command on the VM.** There is no SSH. `scripts/az-run-command.sh` runs a command as root through Azure's [Run Command](https://learn.microsoft.com/en-us/azure/virtual-machines/linux/run-command), which needs the Virtual Machine Contributor role or higher. Wrap the whole command in quotes:
 
 ```bash
-./scripts/az-run-command.sh "cd /home/azureuser/project-99 && docker compose ps -a"
-./scripts/az-run-command.sh "cd /home/azureuser/project-99 && docker compose logs --tail 30 caddy"
+./scripts/az-run-command.sh "cd /home/azureuser/doc-status && docker compose ps -a"
+./scripts/az-run-command.sh "cd /home/azureuser/doc-status && docker compose logs --tail 30 caddy"
 ```
 
 It runs one command at a time, can't cancel one that has started, and returns only the last 4 KB of output. It also doesn't fail when the command on the VM fails, so read the output.
@@ -132,7 +132,7 @@ Afterwards, make any fix permanent through a pull request. Dashboard edits saved
 
 ### Resizing the VM
 
-The VM has only 1 GiB of memory. **Resize it to B2als v2 (4 GiB) at the first OOM kill or unexplained container restart** ([ADR-0006](https://github.com/szeyoong-low/project-99/wiki/ADR-0006-Azure-VM-and-data-disk)). To check for either, log in as in [Emergency admin access](#emergency-admin-access), then run:
+The VM has only 1 GiB of memory. **Resize it to B2als v2 (4 GiB) at the first OOM kill or unexplained container restart** ([ADR-0006](https://github.com/szeyoong-low/doc-status/wiki/ADR-0006-Azure-VM-and-data-disk)). To check for either, log in as in [Emergency admin access](#emergency-admin-access), then run:
 
 ```bash
 # OOM kills in the kernel log, across reboots. No output means none.
@@ -150,7 +150,7 @@ To resize:
 
 3. Merge the change. The deploy resizes the VM, which [restarts it](https://learn.microsoft.com/en-us/azure/virtual-machines/sizes/resize-vm), so expect a short outage. The disks and the IP address stay.
 
-B2als v2 isn't in Azure's free offer, so update [Cost management](https://github.com/szeyoong-low/project-99/wiki/Cost-management) and the budget in `infra/budget.tf` too.
+B2als v2 isn't in Azure's free offer, so update [Cost management](https://github.com/szeyoong-low/doc-status/wiki/Cost-management) and the budget in `infra/budget.tf` too.
 
 ### Git hooks
 

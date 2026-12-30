@@ -4,20 +4,20 @@ How the engineering skills should consume this repo's domain documentation when 
 
 ## Where domain docs live
 
-Domain documentation for project-99 (the glossary, project context, ADRs and architecture overviews) lives in the GitHub wiki, which is cloned as the `project-99.wiki/` submodule. It is committed separately from the code and published as wiki pages. Agent steering (`CLAUDE.md`, `docs/agents/`) stays in this repo, not the wiki. This **overrides** the default locations the skills assume:
+Domain documentation for doc-status (the glossary, project context, ADRs and architecture overviews) lives in the GitHub wiki, which is cloned as the `doc-status.wiki/` submodule. It is committed separately from the code and published as wiki pages. Agent steering (`CLAUDE.md`, `docs/agents/`) stays in this repo, not the wiki. This **overrides** the default locations the skills assume:
 
 | Skills' default        | In this repo                                  |
 | ---------------------- | --------------------------------------------- |
-| `GLOSSARY.md` (root)   | `project-99.wiki/Glossary.md`                 |
-| `docs/adr/NNNN-slug.md` | `project-99.wiki/ADR-NNNN-slug.md`           |
+| `GLOSSARY.md` (root)   | `doc-status.wiki/Glossary.md`                 |
+| `docs/adr/NNNN-slug.md` | `doc-status.wiki/ADR-NNNN-slug.md`           |
 
-The wiki is flat: GitHub wiki pages are addressed by file name, not folder, so don't create subdirectories. ADRs keep sequential numbering. To find the next number, scan `project-99.wiki/ADR-*.md` for the highest one. Use Title-case, hyphenated file names to match the existing pages.
+The wiki is flat: GitHub wiki pages are addressed by file name, not folder, so don't create subdirectories. ADRs keep sequential numbering. To find the next number, scan `doc-status.wiki/ADR-*.md` for the highest one. Use Title-case, hyphenated file names to match the existing pages.
 
 ## Before exploring, read these
 
-- **`project-99.wiki/Glossary.md`**
-- **`project-99.wiki/Context.md`**: project scope and the systems in play. This is background, not the glossary.
-- **`project-99.wiki/ADR-*.md`**: read ADRs that touch the area you're about to work in.
+- **`doc-status.wiki/Glossary.md`**
+- **`doc-status.wiki/Context.md`**: project scope and the systems in play. This is background, not the glossary.
+- **`doc-status.wiki/ADR-*.md`**: read ADRs that touch the area you're about to work in.
 
 If any of these files don't exist, **proceed silently**. Don't flag their absence; don't suggest creating them upfront. The `/domain-modeling` skill (reached via `/grill-with-docs` and `/improve-codebase-architecture`) creates them lazily, at the wiki paths above, when terms or decisions actually get resolved.
 
@@ -26,10 +26,10 @@ If any of these files don't exist, **proceed silently**. Don't flag their absenc
 Single-context repo:
 
 ```
-project-99/
+doc-status/
 ├── CLAUDE.md
 ├── docs/agents/                  ← agent steering (stays in the repo)
-├── project-99.wiki/              ← git submodule (the GitHub wiki)
+├── doc-status.wiki/              ← git submodule (the GitHub wiki)
 │   ├── Home.md
 │   ├── Context.md
 │   ├── Glossary.md
@@ -54,4 +54,4 @@ If your output contradicts an existing ADR, surface it explicitly rather than si
 
 ## Committing
 
-Wiki changes are committed and pushed from inside `project-99.wiki/` (its own git repo), separately from code changes. The parent repo only records the submodule pointer.
+Wiki changes are committed and pushed from inside `doc-status.wiki/` (its own git repo), separately from code changes. The parent repo only records the submodule pointer.
