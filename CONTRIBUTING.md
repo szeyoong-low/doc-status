@@ -115,8 +115,8 @@ az account set --subscription "$AZURE_SUBSCRIPTION_ID"
 **A shell command on the VM.** There is no SSH. `scripts/az-run-command.sh` runs a command as root through Azure's [Run Command](https://learn.microsoft.com/en-us/azure/virtual-machines/linux/run-command), which needs the Virtual Machine Contributor role or higher. Wrap the whole command in quotes:
 
 ```bash
-./scripts/az-run-command.sh "cd /home/azureuser/project-99 && docker compose ps -a"
-./scripts/az-run-command.sh "cd /home/azureuser/project-99 && docker compose logs --tail 30 caddy"
+./scripts/az-run-command.sh "cd /home/azureuser/doc-status && docker compose ps -a"
+./scripts/az-run-command.sh "cd /home/azureuser/doc-status && docker compose logs --tail 30 caddy"
 ```
 
 It runs one command at a time, can't cancel one that has started, and returns only the last 4 KB of output. It also doesn't fail when the command on the VM fails, so read the output.

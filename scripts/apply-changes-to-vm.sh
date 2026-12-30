@@ -1,8 +1,8 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-readonly REPO_DIR=/home/azureuser/project-99
-readonly REPO_URL=https://github.com/szeyoong-low/project-99.git
+readonly REPO_DIR=/home/azureuser/doc-status
+readonly REPO_URL=https://github.com/szeyoong-low/doc-status.git
 
 # Wait for data disk mount to be completed, in case the VM was just created
 cloud-init status --wait

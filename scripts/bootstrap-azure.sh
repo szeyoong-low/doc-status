@@ -18,7 +18,7 @@ readonly DEPLOY_FEDERATED_CREDENTIAL="github-production"
 readonly STATE_STORAGE_RETENTION_DAYS=30
 
 # For OIDC. `gh api repos/szeyoong-low/doc-status/actions/oidc/customization/sub`
-readonly GITHUB_SUBJECT="repo:szeyoong-low@155276011/project-99@1496658933:environment:production"
+readonly GITHUB_SUBJECT="repo:szeyoong-low@155276011/doc-status@1496658933:environment:production"
 
 # Usage: assign_role <User|ServicePrincipal> <principal ID> <role> <scope>
 assign_role() {
