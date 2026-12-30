@@ -6,17 +6,19 @@ A grassroots initiative to help Imperial Computing achieve enterprise-grade site
 
 ## Problem statement
 
-[Imperial College London's Department of Computing](https://www.imperial.ac.uk/computing/) hosts all of their teaching and research services on-prem. Their infrastructure is struggling to keep up with users' needs.
+> We don't do pass/fail modules here at Imperial Computing. Let's not let our site reliability be the first!
+
+[Imperial College London's Department of Computing](https://www.imperial.ac.uk/computing/) hosts all of their teaching and research services on-prem. Their infrastructure is unable to keep up with users' needs.
 
 - Version control and assignment submission services frequently go down near deadlines and during other periods of high usage.
 
 - Students swamp course Q&A boards with complaints about downtime and requests for extensions.
 
-- Service degradation frequently happen without warning, regardless of whether they are due to unforeseen technical failures or planned downtime.
+- Service degradation frequently happens without warning, regardless of whether they are due to unforeseen technical failures or planned downtime.
 
-- The [Computing Support Group (CSG)](https://www.imperial.ac.uk/computing/people/csg/) running the underlying infrastructure is understaffed and under-resourced. They do not have sufficient manpower to administer the department's systems and complete crucial upgrades, let alone provide support outside of working hours when most incidents happen (especially around 7pm deadlines).
+- The [Computing Support Group (CSG)](https://www.imperial.ac.uk/computing/people/csg/) running the underlying infrastructure needs more resources to administer the department's systems and complete crucial upgrades. At present, it is unfeasible for them to provide support outside of working hours when most incidents happen (especially around 7pm deadlines).
 
-- Students have become apathetic about the reliability of deparment services. Sentiment towards CSG and developers is negative.
+- Students have become apathetic about the reliability of deparment services. Sentiment towards CSG and developers of internal tooling has been fairly negative.
 
 ## Diagnosis
 
@@ -66,7 +68,7 @@ Read about the design and implementation details [here](https://github.com/szeyo
 
 ## Stakeholder management
 
-To validate my ideas and seek feedback as I iterate, I have been working closely with CSG staff. I plan to meet with the [electronic marking systems](https://www.imperial.ac.uk/staff/educational-development/teaching-toolkit/remote-online-learning/case-studies/electronic-marking-and-tests/) and [EdTech](https://edtech.pages.doc.ic.ac.uk/) teams to get their buy-in.
+To validate my ideas and seek feedback as I iterate, I have been working closely with CSG staff. I plan to meet with the [electronic marking systems (LabTS)](https://www.imperial.ac.uk/staff/educational-development/teaching-toolkit/remote-online-learning/case-studies/electronic-marking-and-tests/) and [EdTech](https://edtech.pages.doc.ic.ac.uk/) teams to get their buy-in.
 
 ## Project roadmap
 
